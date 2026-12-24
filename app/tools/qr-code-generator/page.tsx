@@ -118,6 +118,39 @@ export default function QRCodeGenerator() {
     setCopied(false);
   }
 
+  const faqs = [
+    {
+      question: "What is a QR code?",
+      answer:
+        "A QR code (Quick Response code) is a type of two-dimensional barcode that stores information such as website links, text and Wi-Fi connection details. A smartphone camera or QR scanner can read it.",
+    },
+    {
+      question: "How do I create a QR code?",
+      answer:
+        "Select URL, Text or Wi-Fi, enter your information and customize the size and colors. Your QR code will appear automatically in the live preview. Click Download PNG to save it.",
+    },
+    {
+      question: "Can I create a QR code for Wi-Fi?",
+      answer:
+        "Yes. Select the Wi-Fi option, enter your network name and password, and choose the security type. Compatible devices can scan the QR code to connect to your network.",
+    },
+    {
+      question: "Can I customize QR code colors and size?",
+      answer:
+        "Yes. You can select the QR code color, background color and output size from 150 to 600 pixels.",
+    },
+    {
+      question: "Can I download my QR code?",
+      answer:
+        "Yes. You can download your generated QR code as a PNG image and use it on compatible digital or printed materials.",
+    },
+    {
+      question: "Is the QR code generator free?",
+      answer:
+        "Yes. Zero Plugger's QR code generator is free to use. You can create and download QR codes without creating an account.",
+    },
+  ];
+
   return (
     <main className="min-h-screen bg-[#070b16] text-white px-5 py-12">
       <div className="max-w-6xl mx-auto">
@@ -128,18 +161,19 @@ export default function QRCodeGenerator() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            QR Code Generator
+            Free QR Code Generator
           </h1>
 
           <p className="text-gray-400 max-w-xl mx-auto">
-            Generate custom QR codes for websites, text and Wi-Fi.
-            Download your QR code instantly.
+            Create custom QR codes for websites, text and Wi-Fi.
+            Customize colors and size, preview instantly and download
+            your QR code as a PNG image for free.
           </p>
         </header>
 
-        <div className="grid lg:grid-cols-2 gap-8">
+        {/* QR CODE SETTINGS */}
 
-          {/* SETTINGS */}
+        <div className="grid lg:grid-cols-2 gap-8">
 
           <section className="rounded-3xl border border-white/10 bg-[#111827] p-6 md:p-8">
             <h2 className="text-xl font-semibold mb-6">
@@ -280,7 +314,7 @@ export default function QRCodeGenerator() {
             </button>
           </section>
 
-          {/* PREVIEW */}
+          {/* LIVE PREVIEW */}
 
           <section className="rounded-3xl border border-white/10 bg-[#111827] p-6 md:p-8 flex flex-col items-center justify-center">
             <h2 className="text-xl font-semibold mb-2">
@@ -333,8 +367,153 @@ export default function QRCodeGenerator() {
               Created with Zero Plugger QR Generator
             </p>
           </section>
-
         </div>
+
+        {/* SEO CONTENT */}
+
+        <section className="mt-20 space-y-12">
+
+          <div>
+            <h2 className="text-2xl font-bold">
+              What Is a QR Code Generator?
+            </h2>
+
+            <p className="mt-4 leading-7 text-gray-300">
+              A QR code generator is an online tool that converts
+              information into a scannable two-dimensional barcode.
+              QR codes can store website URLs, plain text and wireless
+              network connection details. People can scan them using
+              compatible smartphones and QR code readers.
+            </p>
+
+            <p className="mt-3 leading-7 text-gray-300">
+              Zero Plugger provides a free QR code generator that lets
+              you create custom QR codes in seconds. Enter your
+              information, choose your preferred colors and size,
+              preview your result and download it as a PNG image.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-2xl font-bold">
+              How to Create a QR Code Online
+            </h2>
+
+            <ol className="mt-4 list-inside list-decimal space-y-3 leading-7 text-gray-300">
+              <li>Select URL, Text or Wi-Fi as your QR code type.</li>
+              <li>Enter your website address, text or Wi-Fi details.</li>
+              <li>Choose your preferred QR code size.</li>
+              <li>Customize the QR code and background colors.</li>
+              <li>Check your QR code in the live preview.</li>
+              <li>Click Download PNG to save your QR code.</li>
+            </ol>
+          </div>
+
+          <div>
+            <h2 className="text-2xl font-bold">
+              Features of Our Free QR Code Generator
+            </h2>
+
+            <ul className="mt-4 list-inside list-disc space-y-3 leading-7 text-gray-300">
+              <li>
+                <strong className="text-white">URL QR Codes:</strong>{" "}
+                Convert website links into scannable QR codes.
+              </li>
+              <li>
+                <strong className="text-white">Text QR Codes:</strong>{" "}
+                Turn plain text into a QR code.
+              </li>
+              <li>
+                <strong className="text-white">Wi-Fi QR Codes:</strong>{" "}
+                Create QR codes containing wireless network details.
+              </li>
+              <li>
+                <strong className="text-white">Custom Size:</strong>{" "}
+                Choose an output size between 150 and 600 pixels.
+              </li>
+              <li>
+                <strong className="text-white">Custom Colors:</strong>{" "}
+                Select different QR code and background colors.
+              </li>
+              <li>
+                <strong className="text-white">Live Preview:</strong>{" "}
+                See changes automatically as you customize your code.
+              </li>
+              <li>
+                <strong className="text-white">PNG Download:</strong>{" "}
+                Save your generated QR code as an image.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-2xl font-bold">
+              Where Can You Use QR Codes?
+            </h2>
+
+            <p className="mt-4 leading-7 text-gray-300">
+              QR codes are useful in many everyday situations.
+              Businesses can place them on menus, product packaging,
+              business cards and promotional materials. Students and
+              teachers can share useful links, while individuals can
+              use Wi-Fi QR codes to make network access easier.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-2xl font-bold">
+              Frequently Asked Questions
+            </h2>
+
+            <div className="mt-6 space-y-4">
+              {faqs.map((faq, index) => (
+                <div
+                  key={index}
+                  className="rounded-xl border border-white/10 bg-[#111827] p-5"
+                >
+                  <h3 className="font-semibold text-white">
+                    {faq.question}
+                  </h3>
+
+                  <p className="mt-3 leading-7 text-gray-400">
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* RELATED TOOLS */}
+
+        <section className="mt-12 border-t border-white/10 pt-8">
+          <h2 className="text-2xl font-bold">
+            Explore More Free Tools
+          </h2>
+
+          <div className="mt-5 flex flex-wrap gap-5">
+            <a
+              href="/tools/word-counter"
+              className="text-blue-400 hover:underline"
+            >
+              Word Counter →
+            </a>
+
+            <a
+              href="/tools/case-converter"
+              className="text-blue-400 hover:underline"
+            >
+              Case Converter →
+            </a>
+
+            <a
+              href="/tools/fancy-text-generator"
+              className="text-blue-400 hover:underline"
+            >
+              Fancy Text Generator →
+            </a>
+          </div>
+        </section>
 
         <footer className="text-center text-gray-600 text-sm mt-12">
           © 2026 Zero Plugger. All rights reserved.

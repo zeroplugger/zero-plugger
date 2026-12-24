@@ -80,7 +80,6 @@ export default function ImageConverterPage() {
             throw new Error("Could not process this image.");
           }
 
-          // JPEG does not support transparency, so use a white background.
           if (format === "image/jpeg") {
             context.fillStyle = "#ffffff";
             context.fillRect(0, 0, canvas.width, canvas.height);
@@ -166,12 +165,13 @@ export default function ImageConverterPage() {
           </div>
 
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            Image <span className="text-blue-400">Converter</span>
+            Free Online Image <span className="text-blue-400">Converter</span>
           </h1>
 
           <p className="mx-auto mt-4 max-w-2xl text-gray-400">
-            Convert images between JPG, PNG, and WebP formats quickly and
-            securely in your browser.
+            Convert images between JPG, PNG, and WebP formats online.
+            Adjust image quality and download your converted picture
+            directly from your browser.
           </p>
         </div>
 
@@ -219,7 +219,7 @@ export default function ImageConverterPage() {
                 <div className="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-black/30">
                   <img
                     src={preview}
-                    alt="Original upload"
+                    alt="Original uploaded image"
                     className="max-h-full max-w-full object-contain"
                   />
                 </div>
@@ -313,7 +313,7 @@ export default function ImageConverterPage() {
               <div className="flex min-h-64 items-center justify-center rounded-xl bg-black/30 p-4">
                 <img
                   src={convertedUrl}
-                  alt="Converted image"
+                  alt="Converted image result"
                   className="max-h-80 max-w-full object-contain"
                 />
               </div>
@@ -352,6 +352,159 @@ export default function ImageConverterPage() {
             🔒 Your images are processed locally in your browser.
           </p>
         </div>
+
+        <section className="mt-14 space-y-5 text-gray-300">
+          <h2 className="text-2xl font-bold text-white">
+            What Is an Image Converter?
+          </h2>
+          <p>
+            An image converter is an online tool that changes a picture
+            from one file format into another. For example, you can convert
+            JPG to PNG, PNG to WebP, or WebP to JPG. Different image formats
+            are useful for photography, websites, graphic design and
+            everyday digital projects.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">
+            How to Convert Images Online
+          </h2>
+          <ol className="list-inside list-decimal space-y-2">
+            <li>Upload a JPG, PNG or WebP image from your device.</li>
+            <li>Select your preferred output format.</li>
+            <li>Adjust image quality if you choose JPG or WebP.</li>
+            <li>Click Convert Image to process your picture.</li>
+            <li>Preview the converted image and download it.</li>
+          </ol>
+
+          <h2 className="text-2xl font-bold text-white">
+            Supported Image Formats
+          </h2>
+          <ul className="list-inside list-disc space-y-2">
+            <li><strong>JPG / JPEG:</strong> A widely used format for photographs and compressed images.</li>
+            <li><strong>PNG:</strong> A lossless format that supports transparent backgrounds.</li>
+            <li><strong>WebP:</strong> A modern web image format that supports lossy and lossless compression and transparency.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Image Converter Features
+          </h2>
+          <ul className="list-inside list-disc space-y-2">
+            <li>Convert between JPG, PNG and WebP.</li>
+            <li>Upload images by browsing or dragging and dropping.</li>
+            <li>Adjust JPG and WebP output quality.</li>
+            <li>Preview the original and converted images.</li>
+            <li>Compare original and converted file sizes.</li>
+            <li>Download the converted image to your device.</li>
+            <li>Process images locally in your browser.</li>
+            <li>Support for image files up to 25 MB.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Why Convert JPG, PNG or WebP?
+          </h2>
+          <p>
+            Image format conversion helps make pictures suitable for
+            different uses. JPG is popular for photographs, PNG is useful
+            when transparency or lossless image storage is needed, and WebP
+            is commonly used to optimize images for websites. The best format
+            depends on your image and how you plan to use it.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">
+            Frequently Asked Questions
+          </h2>
+
+          <div className="space-y-4">
+            <div>
+              <h3 className="font-semibold text-white">
+                1. Is this image converter free?
+              </h3>
+              <p>
+                Yes. You can use the Zero Plugger image converter online
+                without paying for the conversion feature.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                2. Can I convert JPG to PNG?
+              </h3>
+              <p>
+                Yes. Upload your JPG image, select PNG as the output format,
+                and click Convert Image.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                3. Can I convert PNG to WebP?
+              </h3>
+              <p>
+                Yes. Select WebP from the output format menu to convert
+                your PNG image into WebP.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                4. Does JPG support transparent backgrounds?
+              </h3>
+              <p>
+                No. JPG does not support transparency. Transparent areas
+                become white when this tool converts an image to JPG.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                5. Will conversion reduce my image size?
+              </h3>
+              <p>
+                Not always. The resulting file may be smaller or larger
+                depending on the original format, selected format and
+                quality setting.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                6. Are my images uploaded to a server?
+              </h3>
+              <p>
+                No. Image conversion is performed locally in your browser.
+                Your image is not uploaded to a server for conversion.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                7. What is the maximum upload size?
+              </h3>
+              <p>
+                The maximum supported image file size is 25 MB.
+              </p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-white">
+            Explore More Free Image Tools
+          </h2>
+          <p>
+            Try our{" "}
+            <a href="/tools/image-resizer" className="text-blue-400 hover:underline">
+              Image Resizer
+            </a>
+            ,{" "}
+            <a href="/tools/image-compressor" className="text-blue-400 hover:underline">
+              Image Compressor
+            </a>
+            {" "}and{" "}
+            <a href="/tools/image-to-text" className="text-blue-400 hover:underline">
+              Image to Text Converter
+            </a>
+            {" "}to work with your images online.
+          </p>
+        </section>
 
         <p className="mt-8 text-center text-sm text-gray-600">
           © 2026 Zero Plugger. All rights reserved.

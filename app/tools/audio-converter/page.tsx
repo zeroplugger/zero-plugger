@@ -176,18 +176,18 @@ export default function AudioConverter() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Audio Converter
+            Free Online Audio Converter
           </h1>
 
           <p className="text-gray-400 max-w-xl mx-auto">
-            Convert your audio files between MP3, WAV and OGG formats
-            directly in your browser.
+            Convert audio files between MP3, WAV and OGG formats
+            directly in your browser. Choose your preferred output
+            format and MP3 bitrate, then download your converted
+            audio file.
           </p>
         </header>
 
         <div className="grid lg:grid-cols-2 gap-8">
-
-          {/* UPLOAD SECTION */}
 
           <section className="rounded-3xl border border-white/10 bg-[#111827] p-6 md:p-8">
 
@@ -303,8 +303,6 @@ export default function AudioConverter() {
 
           </section>
 
-          {/* RESULT SECTION */}
-
           <section className="rounded-3xl border border-white/10 bg-[#111827] p-6 md:p-8 flex flex-col justify-center">
 
             <div className="text-center">
@@ -386,6 +384,223 @@ export default function AudioConverter() {
 
           </section>
         </div>
+
+        <section className="mt-16 space-y-5 text-gray-300">
+
+          <h2 className="text-2xl font-bold text-white">
+            What Is an Audio Converter?
+          </h2>
+
+          <p>
+            An audio converter is an online tool that changes audio
+            files from one format into another. Different audio formats
+            are useful for different purposes. For example, MP3 is
+            widely used for everyday listening, WAV is useful for
+            uncompressed audio workflows, and OGG is another compressed
+            audio format. Zero Plugger lets you convert supported audio
+            files into MP3, WAV or OGG.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">
+            How to Convert Audio Files Online
+          </h2>
+
+          <ol className="list-inside list-decimal space-y-2">
+            <li>Click Choose Audio File and select an audio file.</li>
+            <li>Choose MP3, WAV or OGG as your output format.</li>
+            <li>If you choose MP3, select your preferred bitrate.</li>
+            <li>Click Convert Audio to start the conversion.</li>
+            <li>Wait for the conversion progress to finish.</li>
+            <li>Preview and download your converted audio file.</li>
+          </ol>
+
+          <h2 className="text-2xl font-bold text-white">
+            Supported Audio Formats
+          </h2>
+
+          <div className="space-y-4">
+            <div>
+              <h3 className="font-semibold text-white">MP3 Format</h3>
+              <p>
+                MP3 is a popular compressed audio format that reduces
+                file size by removing some audio information. It is
+                commonly used for music, podcasts and sharing audio.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">WAV Format</h3>
+              <p>
+                WAV is commonly used for uncompressed audio and
+                professional editing workflows. WAV files are often
+                larger than compressed audio files.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">OGG Format</h3>
+              <p>
+                OGG is a multimedia container commonly used with
+                Vorbis audio compression. It provides another option
+                for storing and sharing compressed audio.
+              </p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-white">
+            Understanding MP3 Bitrate
+          </h2>
+
+          <p>
+            Bitrate describes how much audio data is used per second.
+            A higher MP3 bitrate generally preserves more audio detail
+            but produces a larger file. A lower bitrate can reduce
+            file size but may reduce sound quality.
+          </p>
+
+          <ul className="list-inside list-disc space-y-2">
+            <li>128 kbps – Smaller files with more compression.</li>
+            <li>192 kbps – A balanced everyday listening option.</li>
+            <li>256 kbps – Higher bitrate for more audio detail.</li>
+            <li>320 kbps – The highest MP3 bitrate offered by this tool.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Audio Converter Features
+          </h2>
+
+          <ul className="list-inside list-disc space-y-2">
+            <li>Convert audio into MP3, WAV and OGG.</li>
+            <li>Choose from four MP3 bitrate options.</li>
+            <li>Preview the original audio before conversion.</li>
+            <li>Track conversion progress.</li>
+            <li>Listen to the converted audio before downloading.</li>
+            <li>Download the converted file to your device.</li>
+            <li>Use the tool directly in a supported web browser.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Frequently Asked Questions
+          </h2>
+
+          <div className="space-y-5">
+            <div>
+              <h3 className="font-semibold text-white">
+                1. Is this audio converter free?
+              </h3>
+              <p className="mt-2">
+                Yes. Zero Plugger's audio converter is free to use.
+                You can convert audio files without creating an account.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                2. Which output formats are supported?
+              </h3>
+              <p className="mt-2">
+                This tool supports MP3, WAV and OGG as output formats.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                3. What does MP3 bitrate mean?
+              </h3>
+              <p className="mt-2">
+                MP3 bitrate measures the amount of audio data used
+                per second. Higher bitrates generally provide better
+                sound quality at the cost of larger file sizes.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                4. Does converting audio reduce file size?
+              </h3>
+              <p className="mt-2">
+                It depends on the original format, output format and
+                encoding settings. For example, converting uncompressed
+                WAV audio to MP3 may reduce its file size, but results
+                are not guaranteed.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                5. Can I convert WAV to MP3?
+              </h3>
+              <p className="mt-2">
+                Yes. Upload a supported WAV file, select MP3, choose
+                your preferred bitrate and click Convert Audio.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                6. Can I preview converted audio?
+              </h3>
+              <p className="mt-2">
+                Yes. After conversion, you can play the output audio
+                directly in the result section before downloading it.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                7. Is audio processing performed in the browser?
+              </h3>
+              <p className="mt-2">
+                Audio conversion runs in your browser using FFmpeg
+                WebAssembly. The FFmpeg core files are loaded from a
+                CDN when needed. Conversion can use significant device
+                memory and processing power, especially for large files.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                8. Why is my audio conversion taking time?
+              </h3>
+              <p className="mt-2">
+                The first conversion may take longer because FFmpeg
+                needs to load its processing files. Conversion time
+                also depends on file size, audio length and device
+                performance.
+              </p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-white">
+            Explore More Free Online Tools
+          </h2>
+
+          <p>
+            Discover other useful tools from Zero Plugger:
+          </p>
+
+          <ul className="list-inside list-disc space-y-2">
+            <li>
+              <a href="/tools/pdf-to-jpg" className="text-blue-400 hover:underline">
+                PDF to JPG Converter
+              </a>{" "}
+              – Convert PDF pages into image files.
+            </li>
+            <li>
+              <a href="/tools/image-converter" className="text-blue-400 hover:underline">
+                Image Converter
+              </a>{" "}
+              – Convert images between JPG, PNG and WebP.
+            </li>
+            <li>
+              <a href="/tools/word-counter" className="text-blue-400 hover:underline">
+                Word Counter
+              </a>{" "}
+              – Count words and characters in your text.
+            </li>
+          </ul>
+
+        </section>
 
         <footer className="text-center text-gray-600 text-sm mt-12">
           © 2026 Zero Plugger. All rights reserved.

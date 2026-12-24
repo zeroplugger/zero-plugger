@@ -159,10 +159,12 @@ export default function ImageCompressorPage() {
             ZERO PLUGGER TOOLS
           </p>
           <h1 className="mt-4 text-4xl font-bold md:text-5xl">
-            Image Compressor
+            Free Online Image Compressor
           </h1>
           <p className="mt-4 text-gray-400">
-            Compress images, reduce file size and download instantly.
+            Compress images online, reduce image file size and download
+            optimized JPG, PNG or WebP pictures. Adjust quality to
+            balance file size and visual appearance.
           </p>
         </header>
 
@@ -320,6 +322,169 @@ export default function ImageCompressorPage() {
             </button>
           </section>
         )}
+
+        <section className="mt-14 space-y-5 text-gray-300">
+          <h2 className="text-2xl font-bold text-white">
+            What Is an Image Compressor?
+          </h2>
+          <p>
+            An image compressor is an online tool that helps reduce the
+            file size of pictures. Smaller image files can be easier to
+            upload, share and use on websites. Image compression can
+            help improve page loading performance, depending on the
+            image and how it is used.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">
+            How to Compress an Image Online
+          </h2>
+          <ol className="list-inside list-decimal space-y-2">
+            <li>Upload a JPG, PNG or WebP image.</li>
+            <li>Adjust the compression quality slider.</li>
+            <li>Choose WebP, JPEG or PNG as the output format.</li>
+            <li>Click Compress Image to process your picture.</li>
+            <li>Compare the original and compressed file sizes.</li>
+            <li>Download your compressed image.</li>
+          </ol>
+
+          <h2 className="text-2xl font-bold text-white">
+            Image Compressor Features
+          </h2>
+          <ul className="list-inside list-disc space-y-2">
+            <li>Adjustable image quality from 10% to 100%.</li>
+            <li>Export images in WebP, JPEG or PNG format.</li>
+            <li>Preview the original and compressed images.</li>
+            <li>Compare original and output file sizes.</li>
+            <li>See the percentage size change after processing.</li>
+            <li>Upload image files up to 25 MB.</li>
+            <li>Process images locally in your browser.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Understanding Image Compression Quality
+          </h2>
+          <p>
+            The quality setting controls the encoding quality used for
+            JPEG and WebP output. A lower setting may produce a smaller
+            file with more visible compression. A higher setting usually
+            preserves more visual detail but can create a larger file.
+            PNG is a lossless format, so its output size is not controlled
+            in the same way by this quality slider.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">
+            Which Image Format Should You Choose?
+          </h2>
+          <ul className="list-inside list-disc space-y-2">
+            <li>
+              <strong>WebP:</strong> A modern web format that supports
+              lossy and lossless compression and transparency.
+            </li>
+            <li>
+              <strong>JPEG:</strong> Commonly used for photographs and
+              adjustable lossy compression. Transparency is not supported.
+            </li>
+            <li>
+              <strong>PNG:</strong> A lossless format useful for graphics
+              and transparent images. It may produce larger files.
+            </li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">
+            Frequently Asked Questions
+          </h2>
+
+          <div className="space-y-4">
+            <div>
+              <h3 className="font-semibold text-white">
+                1. Is this image compressor free?
+              </h3>
+              <p>
+                Yes. You can use the Zero Plugger image compressor
+                online without paying for the compression feature.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                2. Which image formats can I use?
+              </h3>
+              <p>
+                You can upload JPG, PNG and WebP images and select
+                WebP, JPEG or PNG as the output format.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                3. Will image compression always reduce file size?
+              </h3>
+              <p>
+                No. The output can sometimes be larger than the original,
+                depending on the image, selected format and quality setting.
+                This tool shows the actual size change after processing.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                4. Does PNG support compression quality settings?
+              </h3>
+              <p>
+                PNG uses lossless encoding in this tool. The quality slider
+                is available for JPEG and WebP, not PNG.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                5. Does JPEG support transparent backgrounds?
+              </h3>
+              <p>
+                No. Transparent areas are filled with white when converting
+                an image to JPEG.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                6. Are my images uploaded to a server?
+              </h3>
+              <p>
+                No. Image processing is performed locally in your browser.
+                Your image is not uploaded to a server for compression.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">
+                7. What is the maximum image upload size?
+              </h3>
+              <p>
+                The maximum supported image file size is 25 MB.
+              </p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-white">
+            Explore More Free Image Tools
+          </h2>
+          <p>
+            Try our{" "}
+            <a href="/tools/image-resizer" className="text-blue-400 hover:underline">
+              Image Resizer
+            </a>
+            ,{" "}
+            <a href="/tools/image-converter" className="text-blue-400 hover:underline">
+              Image Converter
+            </a>
+            {" "}and{" "}
+            <a href="/tools/image-to-text" className="text-blue-400 hover:underline">
+              Image to Text Converter
+            </a>
+            {" "}to work with your images online.
+          </p>
+        </section>
 
         <footer className="mt-12 text-center text-xs text-gray-500">
           Your images are processed locally in your browser.

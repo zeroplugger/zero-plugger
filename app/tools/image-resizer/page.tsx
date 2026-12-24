@@ -125,7 +125,6 @@ export default function ImageResizerPage() {
       });
 
       URL.revokeObjectURL(source);
-
       setOutput(URL.createObjectURL(blob));
     } catch (err) {
       console.error(err);
@@ -154,8 +153,13 @@ export default function ImageResizerPage() {
 
         <header className="mt-10 text-center">
           <p className="font-bold tracking-[0.3em] text-blue-400">ZERO PLUGGER TOOLS</p>
-          <h1 className="mt-4 text-4xl font-bold md:text-5xl">Image Resizer</h1>
-          <p className="mt-4 text-gray-400">Resize images to your exact dimensions.</p>
+          <h1 className="mt-4 text-4xl font-bold md:text-5xl">
+            Free Online Image Resizer
+          </h1>
+          <p className="mt-4 text-gray-400">
+            Resize images online to your exact dimensions. Change image width and height,
+            maintain aspect ratio, and download in JPEG, PNG or WebP format.
+          </p>
         </header>
 
         <section className="mt-10 rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
@@ -173,7 +177,9 @@ export default function ImageResizerPage() {
           >
             <span className="block text-4xl">🖼️</span>
             <span className="mt-3 block font-bold">Upload Image</span>
-            <span className="mt-2 block text-sm text-gray-400">JPG, PNG or WebP · Max 25 MB</span>
+            <span className="mt-2 block text-sm text-gray-400">
+              JPG, PNG or WebP · Max 25 MB
+            </span>
           </button>
 
           {file && (
@@ -181,7 +187,7 @@ export default function ImageResizerPage() {
               <div className="mt-6 grid gap-6 md:grid-cols-2">
                 <div>
                   <h2 className="mb-3 font-semibold">Original Image</h2>
-                  <img src={preview} alt="Original" className="max-h-72 w-full rounded-xl object-contain" />
+                  <img src={preview} alt="Original uploaded image" className="max-h-72 w-full rounded-xl object-contain" />
                   <p className="mt-2 text-sm text-gray-400">
                     {originalWidth} × {originalHeight} px
                   </p>
@@ -287,7 +293,7 @@ export default function ImageResizerPage() {
         {output && (
           <section className="mt-8 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
             <h2 className="text-2xl font-bold">Resized Image</h2>
-            <img src={output} alt="Resized result" className="mt-5 max-h-96 w-full rounded-xl object-contain" />
+            <img src={output} alt="Resized image result" className="mt-5 max-h-96 w-full rounded-xl object-contain" />
             <p className="mt-3 text-sm text-gray-400">{width} × {height} px</p>
             <button
               onClick={downloadImage}
@@ -297,6 +303,95 @@ export default function ImageResizerPage() {
             </button>
           </section>
         )}
+
+        <section className="mt-14 space-y-5 text-gray-300">
+          <h2 className="text-2xl font-bold text-white">What Is an Image Resizer?</h2>
+          <p>
+            An image resizer is an online tool that changes the width and height
+            of a picture. You can resize an image to match specific pixel
+            dimensions for websites, social media, documents, presentations
+            and other digital projects.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">How to Resize an Image Online</h2>
+          <ol className="list-inside list-decimal space-y-2">
+            <li>Upload a JPG, PNG or WebP image.</li>
+            <li>Enter your desired width and height in pixels.</li>
+            <li>Keep the aspect ratio locked to preserve image proportions, if needed.</li>
+            <li>Choose an output format and adjust quality where available.</li>
+            <li>Click Resize Image and download your resized picture.</li>
+          </ol>
+
+          <h2 className="text-2xl font-bold text-white">Image Resizer Features</h2>
+          <ul className="list-inside list-disc space-y-2">
+            <li>Resize images using custom width and height values.</li>
+            <li>Maintain the original image aspect ratio.</li>
+            <li>Quick resize options for 25%, 50%, 75% and 100%.</li>
+            <li>Export images as JPEG, PNG or WebP.</li>
+            <li>Adjust output quality for JPEG and WebP.</li>
+            <li>Upload images up to 25 MB.</li>
+            <li>Process images locally in your browser.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-white">Why Maintain Image Aspect Ratio?</h2>
+          <p>
+            Aspect ratio describes the relationship between an image's width
+            and height. Keeping it locked helps prevent pictures from looking
+            stretched or squashed when you change their dimensions. Turn it off
+            only when you intentionally want different proportions.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">JPEG vs PNG vs WebP</h2>
+          <p>
+            JPEG is commonly used for photographs and supports adjustable
+            compression quality. PNG is useful for graphics that need
+            transparency and lossless image storage. WebP supports modern web
+            image delivery and can provide smaller files at comparable visual
+            quality, depending on the image.
+          </p>
+
+          <h2 className="text-2xl font-bold text-white">Frequently Asked Questions</h2>
+
+          <div className="space-y-4">
+            <div>
+              <h3 className="font-semibold text-white">1. How can I resize an image without stretching it?</h3>
+              <p>Keep the Maintain aspect ratio option enabled. The height or width will adjust automatically when you change the other dimension.</p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">2. Which image formats are supported?</h3>
+              <p>You can upload JPG, PNG and WebP images and choose JPEG, PNG or WebP for the resized output.</p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">3. Is this image resizer free?</h3>
+              <p>Yes. You can use this image resizer online without paying for the resizing feature.</p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">4. What is the maximum image upload size?</h3>
+              <p>The maximum supported upload size is 25 MB.</p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">5. Can I resize an image to custom dimensions?</h3>
+              <p>Yes. Enter your preferred width and height in pixels. Each dimension can be up to 10,000 pixels.</p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white">6. Are my uploaded images stored?</h3>
+              <p>The resizing process uses your browser's local image and canvas features. The tool does not upload your image to a server for resizing.</p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-white">Explore More Free Tools</h2>
+          <p>
+            You can also try our{" "}
+            <a href="/tools/image-converter" className="text-blue-400 hover:underline">Image Converter</a>,{" "}
+            <a href="/tools/image-compressor" className="text-blue-400 hover:underline">Image Compressor</a> and{" "}
+            <a href="/tools/image-to-text" className="text-blue-400 hover:underline">Image to Text Converter</a>.
+          </p>
+        </section>
 
         <footer className="mt-12 text-center text-xs text-gray-500">
           Your images are processed locally in your browser.

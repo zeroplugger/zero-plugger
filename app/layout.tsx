@@ -14,9 +14,41 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zero Plugger | Free Online Tools",
+  title: {
+    default: "Zero Plugger – Free Online Tools",
+    template: "%s | Zero Plugger",
+  },
   description:
-    "Zero Plugger provides free online tools for images, PDFs, text, AI and developers. Convert, create and simplify your digital work.",
+    "Explore free online tools at Zero Plugger. Convert PDFs, compress images, generate QR codes, edit text and convert audio with easy-to-use tools.",
+  applicationName: "Zero Plugger",
+  keywords: [
+    "free online tools",
+    "PDF tools",
+    "image compressor",
+    "QR code generator",
+    "audio converter",
+    "word counter",
+    "text tools",
+    "Zero Plugger",
+  ],
+  openGraph: {
+    title: "Zero Plugger – Free Online Tools",
+    description:
+      "Free online tools for PDF, images, text, QR codes and audio.",
+    siteName: "Zero Plugger",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Zero Plugger – Free Online Tools",
+    description:
+      "Free online tools for PDF, images, text, QR codes and audio.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
